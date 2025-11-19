@@ -1,0 +1,51 @@
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Logs
+*.log
+logs/
+D:\\proj\\pyautogui_test\\lol_script.log
+D:\\proj\\pyautogui_test\\run.log
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test / coverage
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Env / secret files
+.env
+.env.* 
+*.pem
+*.key
+
+# Misc
+*.swp
+*.tmp
+*.bak
